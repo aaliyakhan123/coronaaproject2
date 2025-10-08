@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COVID-19 Stats Viewer</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="covid.png">
+</head>
+<body>
+  <main class="wrapper">
+    <h1 class="title">COVID-19 DATA CENTER</h1>
+
+    <div class="search-box">
+      <input type="text" id="countryInput" placeholder="Type country name..." />
+      <button id="fetchBtn">Show Stats</button>
+    </div>
+
+    <section class="stats-grid">
+      <div class="card">
+        <img src="https://img.icons8.com/ios-filled/50/000000/speed.png" alt="Active">
+        <p>Currently Active</p>
+        <h3 id="activeCases">—</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://img.icons8.com/color/64/000000/add.png" alt="New Cases">
+        <p>New Cases Today</p>
+        <h3 id="newCases">—</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://img.icons8.com/color/64/000000/ok--v1.png" alt="Recovered">
+        <p>Total Recovered</p>
+        <h3 id="recoveredCases">—</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://img.icons8.com/ios-glyphs/30/000000/menu--v1.png" alt="Total Cases">
+        <p>Total Confirmed</p>
+        <h3 id="totalCases">—</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://img.icons8.com/external-justicon-lineal-color-justicon/64/000000/external-death-funeral-justicon-lineal-color-justicon.png" alt="Deaths">
+        <p>Total Deaths</p>
+        <h3 id="totalDeaths">—</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://img.icons8.com/color/48/000000/pcr-test--v1.png" alt="Tests">
+        <p>Total Tests Done</p>
+        <h3 id="totalTests">—</h3>
+      </div>
+    </section>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>

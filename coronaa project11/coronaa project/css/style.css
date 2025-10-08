@@ -1,0 +1,47 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e3f2f9, #c9e4ca);
+  color: #222;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Wrapper */
+.wrapper {
+  max-width: 1000px;
+  margin: 10px auto;
+  padding: 20px;
+  background: #ffffffb3;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.wrapper h1{
+  margin: 10px; 
+}
+
+/* Title */
+.title {
+  color: #1a73e8;
+}
+
+/* Search area */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+#countryInput {
+  padding: 14px 25px;
+  width: 280px;
+  border-radius: 30px;
+  border: 2px solid #a4c8f0;
+  font-size: 18px;
+  text-align: center;
+  transition: all 0.3s
+}
+.card p{
+  margin: 0px;
+}
